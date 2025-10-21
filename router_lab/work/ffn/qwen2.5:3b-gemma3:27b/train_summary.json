@@ -1,0 +1,15 @@
+{
+  "router_name": "ffn",
+  "router_conf": {
+    "hidden": 256,
+    "depth": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "epochs": 25,
+    "batch_size": 512,
+    "patience": 5
+  },
+  "selected_by": "valid_accuracy_argmax_prob",
+  "val_accuracy": 0.925000011920929
+}

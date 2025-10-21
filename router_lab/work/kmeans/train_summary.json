@@ -1,0 +1,8 @@
+{
+  "router_name": "kmeans",
+  "router_conf": {
+    "n_clusters": 4
+  },
+  "selected_by": "valid_accuracy_argmax_prob",
+  "val_accuracy": 0.6133333444595337
+}

@@ -1,0 +1,9 @@
+{
+  "router_name": "knn",
+  "router_conf": {
+    "n_neighbors": 30,
+    "metric": "cosine"
+  },
+  "selected_by": "valid_accuracy_argmax_prob",
+  "val_accuracy": 0.9028925895690918
+}

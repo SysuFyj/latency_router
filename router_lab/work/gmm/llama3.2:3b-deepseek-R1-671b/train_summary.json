@@ -1,0 +1,9 @@
+{
+  "router_name": "gmm",
+  "router_conf": {
+    "n_components": 4,
+    "covariance_type": "full"
+  },
+  "selected_by": "valid_accuracy_argmax_prob",
+  "val_accuracy": 0.9214876294136047
+}

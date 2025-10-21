@@ -1,0 +1,12 @@
+{
+  "router_name": "linear",
+  "router_conf": {
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "epochs": 20,
+    "batch_size": 512,
+    "patience": 5
+  },
+  "selected_by": "valid_accuracy_argmax_prob",
+  "val_accuracy": 0.9057692289352417
+}
